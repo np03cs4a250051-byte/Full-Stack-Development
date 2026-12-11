@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: lightyellow;
+  margin: 20px;
+}
+
+h1 {
+  color: darkblue;
+  text-align: center;
+}
+
+h2 {
+  color: green;
+}
+
+.menu {
+  text-align: center;
+  background-color: lightblue;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.menu a {
+  margin: 0 10px;
+  color: black;
+}
+
+ul, ol {
+  background-color: white;
+  padding: 15px 15px 15px 30px;
+  border: 1px solid gray;
+}
+
+.img {
+  width: 250px;
+  padding: 10px;
+  margin-left: 550px;
+}
