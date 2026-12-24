@@ -1,0 +1,106 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: lightyellow;
+  margin: 20px;
+}
+
+h1 {
+  color: darkblue;
+  text-align: center;
+}
+
+h2 {
+  color: green;
+}
+
+.menu {
+  text-align: center;
+  background-color: lightblue;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.menu a {
+  margin: 0 10px;
+  color: black;
+}
+
+ul, ol {
+  background-color: white;
+  padding: 15px 15px 15px 30px;
+  border: 1px solid gray;
+}
+
+.img {
+  width: 250px;
+  padding: 10px;
+  margin-left: 550px;
+}
+/* ===== Added for the combined project (Week 2 PHP content) ===== */
+
+.img {
+  display: block;
+  margin: 10px auto 20px;
+  border-radius: 12px;
+}
+
+.menu a {
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+  color: darkblue;
+}
+
+.intro {
+  text-align: center;
+}
+
+video, audio {
+  display: block;
+  max-width: 100%;
+  margin: 10px 0;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.course {
+  background-color: white;
+  border: 1px solid gray;
+  padding: 15px;
+}
+
+.course h3 {
+  color: darkblue;
+  margin: 5px 0;
+}
+
+.level {
+  color: green;
+  font-weight: bold;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.total {
+  font-weight: bold;
+}
+
+.footer {
+  text-align: center;
+  background-color: lightblue;
+  padding: 10px;
+  margin-top: 30px;
+}
+
+@media screen and (max-width: 600px) {
+  body { margin: 10px; }
+  .img { width: 70%; }
+}
